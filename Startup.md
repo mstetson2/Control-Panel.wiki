@@ -1,4 +1,4 @@
-## LAMP TEST
+### LAMP TEST
 Blinks all pilot lights on control panel to ensure all LED's are functioning
 
 * AUTOMATIC MODE
@@ -11,7 +11,7 @@ Blinks all pilot lights on control panel to ensure all LED's are functioning
   * FUNCTION ENABLE
     * Press RIDE STOP to bypass startup
 
-## STOP TEST
+### STOP TEST
 Press each stop pushbutton to confirm they are working
 * AUTOMATIC MODE
   * Pressing RIDE STOP turns RIDE STOP lamp solid and confirms with the controller the button is properly wired and in working order.
